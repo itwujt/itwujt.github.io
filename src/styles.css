@@ -97,6 +97,7 @@ a:hover { text-decoration: underline; }
 .content {
   flex: 1;
   min-width: 0;
+  max-width: 100%;
   padding: 28px 32px 64px;
 }
 
@@ -118,7 +119,10 @@ a:hover { text-decoration: underline; }
 .markdown-body h5 { margin-top: 1.2em; }
 
 .markdown-body p,
-.markdown-body li { font-size: 16px; }
+.markdown-body li {
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
 .markdown-body img { max-width: 100%; height: auto; }
 .markdown-body ul,
 .markdown-body ol { padding-left: 1.4em; }
@@ -145,6 +149,7 @@ a:hover { text-decoration: underline; }
   background: #f3f4f6;
   border-radius: 4px;
   padding: 0.1em 0.35em;
+  overflow-wrap: anywhere;
 }
 
 .markdown-body pre {
@@ -158,6 +163,8 @@ a:hover { text-decoration: underline; }
   background: transparent;
   padding: 0;
   font-size: 13px;
+  overflow-wrap: normal;
+  white-space: pre;
 }
 
 .home ul { padding-left: 1.2em; }
