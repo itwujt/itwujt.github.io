@@ -92,8 +92,6 @@ a:hover { text-decoration: underline; }
   text-decoration: none;
 }
 
-.sidebar a.draft { color: #8d969e; }
-
 .content {
   flex: 1;
   min-width: 0;
@@ -169,11 +167,6 @@ a:hover { text-decoration: underline; }
 
 .home ul { padding-left: 1.2em; }
 .home li { margin: 6px 0; }
-.draft {
-  margin-left: 8px;
-  color: #8d969e;
-  font-size: 13px;
-}
 
 @media (max-width: 800px) {
   .menu-button { display: inline-block; }

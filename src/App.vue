@@ -19,7 +19,7 @@
               v-for="post in group.posts"
               :key="post.route"
               :to="post.route"
-              :class="{ current: route.path === post.route, draft: post.status !== '已还原' }"
+              :class="{ current: route.path === post.route }"
               @click="open = false"
             >
               {{ post.menu }}

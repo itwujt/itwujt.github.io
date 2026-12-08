@@ -52,6 +52,6 @@ export const posts = Object.values(modules)
 export const categories = categoryOrder
   .map((name) => ({
     name,
-    posts: posts.filter((post) => post.category === name),
+    posts: posts.filter((post) => post.category === name && post.status === '已还原'),
   }))
   .filter((group) => group.posts.length > 0)
