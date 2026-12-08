@@ -126,8 +126,6 @@ a:hover { text-decoration: underline; }
 .markdown-body table {
   width: 100%;
   border-collapse: collapse;
-  display: block;
-  overflow-x: auto;
   margin: 1em 0;
 }
 
@@ -136,6 +134,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid #d8dee4;
   padding: 8px 10px;
   vertical-align: top;
+  overflow-wrap: anywhere;
 }
 
 .markdown-body th { background: #f6f8fa; }
@@ -150,6 +149,7 @@ a:hover { text-decoration: underline; }
 
 .markdown-body pre {
   overflow-x: auto;
+  max-width: 100%;
   border-radius: 8px;
   padding: 14px 16px;
 }
