@@ -2,13 +2,22 @@
 
 线上站点：[https://itwujt.github.io/](https://itwujt.github.io/)
 
-这个仓库是个人技术博客。站点页面来自一套 Vue 单页应用的打包结果，文章当初写在 Vue 组件里，内容是 Typora 导出的 HTML。
+文章在 [content](content/README.md)。站点用 Vite、Vue 3 和 Vue Router 构建，Markdown 在构建时由 markdown-it 和 Shiki 编成页面。
 
-[content](content/README.md) 里是按站点菜单还原出来的 Markdown：9 篇有正文，11 篇在菜单里但页面上还没有正文。图片放在 [content/assets](content/assets)。
+本地预览：
 
-改文章时直接改对应的 Markdown。当前线上页面仍读取仓库根目录的 `index.html` 和 `static/`，还不会自动使用这些 Markdown。
+```bash
+npm install
+npm run dev
+```
 
-站点页头：
+改完文章后重新构建。构建结果写在仓库根目录，GitHub Pages 直接发布 `master` 上的这些静态文件。
+
+```bash
+npm run build
+```
+
+页头：
 
 - Best Wu
 - wechat: 1227321179

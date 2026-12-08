@@ -1,0 +1,21 @@
+{
+  "name": "itwujt-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build-pages.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@shikijs/markdown-it": "^4.6.1",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "shiki": "^4.6.1",
+    "unplugin-vue-markdown": "^32.1.1",
+    "vite": "^6.4.6"
+  }
+}
