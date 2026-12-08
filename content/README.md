@@ -43,4 +43,5 @@
 
 ## 计算机相关知识
 
+- [计算机组成](computer/composition.md) · 已还原 · `/computer_about/composition`
 - [CRC 冗余校验码](computer/crc.md) · 已还原 · `/computer_about/crc`

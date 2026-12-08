@@ -20,6 +20,7 @@ const routeOrder = [
   '/framework/spring_cloud_gateway',
   '/design_patterns/singleton',
   '/propcenter/apollo',
+  '/computer_about/composition',
   '/computer_about/crc',
 ]
 
