@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-改完文章后重新构建。构建结果写在仓库根目录，GitHub Pages 直接发布 `master` 上的这些静态文件。
+改完文章后重新构建。构建结果写在仓库根目录，GitHub Pages 直接发布 `master` 上的这些静态文件。根目录的 `.nojekyll` 让 Pages 跳过 Jekyll，避免把文章里的 `{{ }}` 当成模板。
 
 ```bash
 npm run build
