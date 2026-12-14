@@ -96,17 +96,16 @@ a:hover { text-decoration: underline; }
   flex: 1;
   min-width: 0;
   max-width: 100%;
-  padding: 28px 32px 64px;
+  padding: 0;
+  background: #fff;
 }
 
 .home,
 .markdown-body {
-  max-width: 920px;
-  margin: 0 auto;
+  max-width: none;
+  margin: 0;
   background: #fff;
-  border-radius: 10px;
-  padding: 28px 36px 40px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  padding: 36px 48px 64px;
 }
 
 .home h1,
@@ -181,7 +180,7 @@ a:hover { text-decoration: underline; }
     position: static;
   }
   .sidebar.open { display: block; }
-  .content { padding: 16px; }
+  .content { padding: 0; }
   .home,
   .markdown-body { padding: 20px 16px 28px; }
 }
